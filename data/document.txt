@@ -1,0 +1,17 @@
+JWT Authentication
+
+JSON Web Token (JWT) is an open standard.
+
+A JWT has three parts.
+
+Header
+
+Payload
+
+Signature
+
+JWT is stateless.
+
+JWT is commonly used for authentication and authorization.
+
+JWT should be transmitted over HTTPS.
